@@ -98,7 +98,11 @@ class _FormServisScreenState extends State<FormServisScreen> {
                     hintText: 'Nama Kendaraan',
                     prefixIcon: Icon(Icons.directions_car_outlined,
                         color: Color(0xFF0D9488))),
-                validator: (v) => v!.isEmpty ? 'Wajib diisi' : null),
+                validator: (v) {
+                  if (v == null || v.trim().isEmpty) return 'Wajib diisi';
+                  if (v.trim().length < 3) return 'Minimal 3 huruf';
+                  return null;
+                }),
             const SizedBox(height: 16),
 
             // ===== DAFTAR ITEM SERVIS =====
@@ -144,7 +148,12 @@ class _FormServisScreenState extends State<FormServisScreen> {
                             hintText: 'Ketik jenis servis',
                             prefixIcon: Icon(Icons.build_circle_outlined,
                                 color: Color(0xFF0D9488))),
-                        validator: (v) => v!.isEmpty ? 'Wajib diisi' : null),
+                        validator: (v) {
+                          if (v == null || v.trim().isEmpty)
+                            return 'Wajib diisi';
+                          if (v.trim().length < 3) return 'Minimal 3 huruf';
+                          return null;
+                        }),
                     const SizedBox(height: 10),
                     TextFormField(
                         controller: item.biayaC,
@@ -243,7 +252,11 @@ class _FormServisScreenState extends State<FormServisScreen> {
                     hintText: 'Nama bengkel',
                     prefixIcon:
                         Icon(Icons.store_outlined, color: Color(0xFF0D9488))),
-                validator: (v) => v!.isEmpty ? 'Wajib diisi' : null),
+                validator: (v) {
+                  if (v == null || v.trim().isEmpty) return 'Wajib diisi';
+                  if (v.trim().length < 3) return 'Minimal 3 huruf';
+                  return null;
+                }),
             const SizedBox(height: 16),
             _label('Catatan'),
             TextFormField(

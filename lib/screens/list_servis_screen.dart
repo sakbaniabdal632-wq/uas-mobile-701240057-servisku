@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import '../providers/servis_provider.dart';
 import 'detail_servis_screen.dart';
-import '../format_rupiah.dart';
+import '../utils/format_rupiah.dart';
 
 class ListServisScreen extends StatefulWidget {
   const ListServisScreen({super.key});
