@@ -8,6 +8,11 @@ class DetailServisScreen extends StatelessWidget {
   final Servis servis;
   const DetailServisScreen({super.key, required this.servis});
 
+  Servis getServisTerbaru(BuildContext context, Servis lama) {
+    final list = context.watch<ServisProvider>().list;
+    return list.firstWhere((e) => e.id == lama.id, orElse: () => lama);
+  }
+
   String formatRp(int nominal) {
     String s = nominal.toString();
     String hasil = '';
@@ -25,6 +30,7 @@ class DetailServisScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final servis = getServisTerbaru(context, this.servis);
     // Pecah jadi nama + harga per barang, format: nama|biaya, nama|biaya
     final List<Map<String, String>> daftarJenis = servis.jenisServis
         .split(',')
