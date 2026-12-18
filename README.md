@@ -30,3 +30,13 @@ Saban Ban - Tugas UAS Pemrograman Mobile
 ## Status
 
 Aplikasi selesai dan siap untuk UAS.
+
+## Screenshot
+
+| Dashboard                                    | Daftar Servis                                        | Tambah Servis                                        |
+| -------------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------- |
+| ![Dashboard](docs/screenshots/dashboard.jpg) | ![Daftar Servis](docs/screenshots/daftar_servis.jpg) | ![Tambah Servis](docs/screenshots/tambah_servis.jpg) |
+
+| Struk Servis                                       | Pencarian                                    | Ringkasan                                    |
+| -------------------------------------------------- | -------------------------------------------- | -------------------------------------------- |
+| ![Struk Servis](docs/screenshots/struk_servis.jpg) | ![Pencarian](docs/screenshots/pencarian.jpg) | ![Ringkasan](docs/screenshots/ringkasan.jpg) |
