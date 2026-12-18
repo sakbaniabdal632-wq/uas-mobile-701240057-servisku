@@ -70,7 +70,7 @@ class DetailServisScreen extends StatelessWidget {
                 borderRadius: BorderRadius.circular(12),
                 boxShadow: [
                   BoxShadow(
-                      color: Colors.black.withOpacity(0.08),
+                      color: Colors.black12.withValues(alpha: 0.08),
                       blurRadius: 15,
                       offset: const Offset(0, 5))
                 ],
