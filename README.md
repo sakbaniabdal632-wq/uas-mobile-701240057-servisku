@@ -1,17 +1,24 @@
-# servisku
+# SERVISKU - Aplikasi Riwayat Servis Kendaraan
 
-A new Flutter project.
+Aplikasi Flutter untuk mencatat riwayat servis kendaraan, lengkap dengan struk digital, pencarian, dan ringkasan biaya.
 
-## Getting Started
+## Fitur Utama
+- Dashboard - Ringkasan total servis dan total biaya
+- Daftar Servis - Lihat semua riwayat servis
+- Pencarian - Cari jenis servis atau kendaraan
+- Urutkan - Terbaru, Termurah, Termahal
+- Tambah & Edit Servis - Form dengan validasi
+- Hapus Servis - Dengan dialog konfirmasi
+- Struk Digital - Detail seperti struk bengkel
 
-This project is a starting point for a Flutter application.
+## Teknologi
+- Flutter & Dart
+- Provider
+- SQLite (sqflite)
 
-A few resources to get you started if this is your first Flutter project:
+## Cara Menjalankan
+flutter pub get
+flutter run
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Dibuat Oleh
+Saban Ban - Tugas UAS Pemrograman Mobile
